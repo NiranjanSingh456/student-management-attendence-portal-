@@ -1,0 +1,217 @@
+/* ==========================================
+   ATTENDANCE MANAGEMENT
+========================================== */
+
+.attendance-container {
+    background: #ffffff;
+    padding: 24px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.attendance-container h2 {
+    color: #1e3a8a;
+    margin-bottom: 20px;
+}
+
+/* ==========================================
+   ATTENDANCE DETAILS
+========================================== */
+
+.attendance-details {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.attendance-details input,
+.attendance-details select {
+    width: 100%;
+}
+
+/* ==========================================
+   ATTENDANCE ACTIONS
+========================================== */
+
+.attendance-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 18px 0;
+}
+
+.attendance-actions button {
+    padding: 9px 15px;
+}
+
+.mark-all-present {
+    background: #15803d;
+}
+
+.mark-all-present:hover {
+    background: #166534;
+}
+
+.mark-all-absent {
+    background: #dc2626;
+}
+
+.mark-all-absent:hover {
+    background: #b91c1c;
+}
+
+/* ==========================================
+   ATTENDANCE STATUS SELECT
+========================================== */
+
+.attendance-status-select {
+    min-width: 125px;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #d1d5db;
+}
+
+.attendance-status-select.present {
+    border-color: #15803d;
+    color: #15803d;
+}
+
+.attendance-status-select.absent {
+    border-color: #dc2626;
+    color: #dc2626;
+}
+
+.attendance-status-select.late {
+    border-color: #d97706;
+    color: #d97706;
+}
+
+.attendance-status-select.on-leave {
+    border-color: #2563eb;
+    color: #2563eb;
+}
+
+/* ==========================================
+   ATTENDANCE SUMMARY
+========================================== */
+
+.attendance-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.attendance-summary-card {
+    background: #ffffff;
+    padding: 18px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.attendance-summary-card h3 {
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.attendance-summary-card p {
+    font-size: 25px;
+    font-weight: 700;
+    color: #1e3a8a;
+    margin: 0;
+}
+
+/* ==========================================
+   ELIGIBILITY
+========================================== */
+
+.eligibility-success {
+    color: #15803d;
+    font-weight: 700;
+}
+
+.eligibility-warning {
+    color: #dc2626;
+    font-weight: 700;
+}
+
+/* ==========================================
+   ATTENDANCE PROGRESS
+========================================== */
+
+.attendance-progress-container {
+    height: 14px;
+    width: 100%;
+    background: #e5e7eb;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 12px 0;
+}
+
+.attendance-progress-bar {
+    height: 100%;
+    width: 0;
+    background: #15803d;
+    transition: width 0.3s ease;
+}
+
+/* ==========================================
+   STUDENT ATTENDANCE DETAILS
+========================================== */
+
+.student-attendance-details {
+    background: #ffffff;
+    padding: 20px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.student-attendance-details h3 {
+    color: #1e3a8a;
+}
+
+.student-attendance-details p {
+    margin: 8px 0;
+}
+
+/* ==========================================
+   ATTENDANCE REMARKS
+========================================== */
+
+.attendance-remarks {
+    width: 100%;
+    min-height: 80px;
+    margin-top: 15px;
+}
+
+/* ==========================================
+   RESPONSIVE ATTENDANCE
+========================================== */
+
+@media (max-width: 800px) {
+    .attendance-details {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .attendance-summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .attendance-details,
+    .attendance-summary-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .attendance-container {
+        padding: 15px;
+    }
+
+    .attendance-actions button {
+        flex: 1 1 100%;
+    }
+}

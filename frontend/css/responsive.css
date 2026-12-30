@@ -1,0 +1,163 @@
+/* ==========================================
+   GLOBAL RESPONSIVE STYLES
+========================================== */
+
+@media (max-width: 1024px) {
+    .container {
+        width: 96%;
+    }
+
+    .dashboard-content {
+        padding: 22px;
+    }
+}
+
+/* ==========================================
+   TABLETS
+========================================== */
+
+@media (max-width: 768px) {
+    .dashboard-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .sidebar a {
+        display: inline-block;
+        margin: 3px;
+    }
+
+    .dashboard-content {
+        padding: 18px;
+    }
+
+    .stats-grid,
+    .quick-links-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .attendance-details {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dashboard-header {
+        flex-wrap: wrap;
+    }
+}
+
+/* ==========================================
+   MOBILE DEVICES
+========================================== */
+
+@media (max-width: 576px) {
+    body {
+        font-size: 14px;
+    }
+
+    .container {
+        width: 94%;
+        margin: 18px auto;
+    }
+
+    .dashboard-header {
+        padding: 14px;
+        gap: 10px;
+    }
+
+    .dashboard-header h2 {
+        font-size: 17px;
+    }
+
+    .dashboard-content {
+        padding: 14px;
+    }
+
+    .welcome-section {
+        padding: 18px;
+    }
+
+    .welcome-section h1,
+    .page-heading h1 {
+        font-size: 21px;
+    }
+
+    .stats-grid,
+    .quick-links-grid,
+    .attendance-details,
+    .attendance-summary-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-card {
+        min-height: 95px;
+    }
+
+    .stat-card p {
+        font-size: 23px;
+    }
+
+    .info-card,
+    .quick-link {
+        padding: 15px;
+    }
+
+    .academic-tabs {
+        gap: 5px;
+    }
+
+    .academic-tabs button {
+        flex: 1 1 auto;
+        padding: 9px 10px;
+        font-size: 12px;
+    }
+
+    .login-card {
+        padding: 22px;
+    }
+
+    form button {
+        width: 100%;
+    }
+}
+
+/* ==========================================
+   SMALL MOBILE DEVICES
+========================================== */
+
+@media (max-width: 380px) {
+    .dashboard-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .header-actions {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .sidebar a {
+        display: block;
+    }
+
+    .academic-tabs button {
+        flex-basis: 100%;
+    }
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}

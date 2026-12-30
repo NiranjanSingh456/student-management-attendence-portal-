@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | College Management Portal</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/forms.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<main class="login-container">
+
+    <section class="login-card">
+
+        <div class="login-header">
+            <h1>College Portal</h1>
+            <p>Student Management & Attendance System</p>
+        </div>
+
+        <form id="loginForm">
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    autocomplete="username"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                    required
+                >
+            </div>
+
+            <button type="submit" id="loginButton">
+                Login
+            </button>
+
+            <p id="loginMessage" role="alert"></p>
+
+        </form>
+
+        <div class="login-footer">
+            <p>Demo accounts · admin, hod, faculty or student<br>Use @example.com with password Team1Demo!</p>
+        </div>
+
+    </section>
+
+</main>
+
+
+<script src="login.js"></script>
+
+</body>
+</html>
+

@@ -1,0 +1,145 @@
+/* ==========================================
+   TABLE CONTAINER
+========================================== */
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    margin: 18px 0;
+}
+
+/* ==========================================
+   TABLE STRUCTURE
+========================================== */
+
+table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    background: #ffffff;
+}
+
+thead {
+    background: #eff6ff;
+}
+
+th {
+    padding: 14px 15px;
+    text-align: left;
+    font-size: 13px;
+    font-weight: 700;
+    color: #1e3a8a;
+    border-bottom: 2px solid #dbeafe;
+    white-space: nowrap;
+}
+
+td {
+    padding: 13px 15px;
+    font-size: 14px;
+    color: #374151;
+    border-bottom: 1px solid #e5e7eb;
+    vertical-align: middle;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+tbody tr:hover {
+    background: #f8fafc;
+}
+
+/* ==========================================
+   TABLE ACTION BUTTONS
+========================================== */
+
+td button {
+    padding: 7px 11px;
+    font-size: 12px;
+    border-radius: 5px;
+    white-space: nowrap;
+}
+
+/* ==========================================
+   TABLE STATUS
+========================================== */
+
+.status-active {
+    color: #15803d;
+    background: #dcfce7;
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.status-inactive {
+    color: #b91c1c;
+    background: #fee2e2;
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* ==========================================
+   EMPTY TABLE STATE
+========================================== */
+
+tbody td[colspan] {
+    text-align: center;
+    padding: 25px;
+    color: #6b7280;
+}
+
+/* ==========================================
+   ATTENDANCE TABLE
+========================================== */
+
+.attendance-table th,
+.attendance-table td {
+    text-align: center;
+}
+
+.attendance-table th:first-child,
+.attendance-table td:first-child {
+    text-align: left;
+}
+
+/* ==========================================
+   RESPONSIVE TABLE
+========================================== */
+
+@media (max-width: 600px) {
+    .table-responsive {
+        border-radius: 6px;
+    }
+
+    th,
+    td {
+        padding: 10px;
+        font-size: 12px;
+    }
+}
+
+/* ==========================================
+   PRINT
+========================================== */
+
+@media print {
+    .table-responsive {
+        overflow: visible;
+        border: 1px solid #ccc;
+    }
+
+    table {
+        min-width: 100%;
+    }
+
+    th,
+    td {
+        padding: 8px;
+        color: #000;
+    }
+}

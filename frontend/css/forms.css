@@ -1,0 +1,183 @@
+/* ==========================================
+   FORM LAYOUT
+========================================== */
+
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: flex-start;
+}
+
+form input:not([type="checkbox"]),
+form select,
+form textarea {
+    flex: 1 1 220px;
+    min-width: 0;
+}
+
+form textarea {
+    flex-basis: 100%;
+}
+
+form button {
+    align-self: flex-end;
+}
+
+/* ==========================================
+   FORM GROUPS
+========================================== */
+
+.form-group {
+    width: 100%;
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    margin: 0;
+}
+
+/* ==========================================
+   LOGIN FORM
+========================================== */
+
+.login-card form {
+    display: block;
+}
+
+.login-card .form-group {
+    margin-bottom: 18px;
+}
+
+.login-card input {
+    width: 100%;
+}
+
+.login-card button {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+}
+
+/* ==========================================
+   REGISTRATION FORMS
+========================================== */
+
+#studentForm,
+#facultyForm,
+#departmentForm,
+#courseForm,
+#academicYearForm,
+#semesterForm,
+#sectionForm,
+#subjectForm {
+    background: #ffffff;
+    padding: 20px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+/* ==========================================
+   FORM VALIDATION
+========================================== */
+
+input:invalid:not(:placeholder-shown),
+select:invalid {
+    border-color: #d1d5db;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+/* ==========================================
+   CHECKBOX AND RADIO
+========================================== */
+
+input[type="checkbox"],
+input[type="radio"] {
+    width: auto;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+label:has(input[type="checkbox"]) {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* ==========================================
+   FILTER FORMS
+========================================== */
+
+.filter-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.filter-form input,
+.filter-form select {
+    flex: 1 1 180px;
+}
+
+/* ==========================================
+   FORM MESSAGES
+========================================== */
+
+.form-message {
+    width: 100%;
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* ==========================================
+   RESPONSIVE FORMS
+========================================== */
+
+@media (max-width: 600px) {
+    form {
+        display: block;
+    }
+
+    form input:not([type="checkbox"]),
+    form select,
+    form textarea {
+        width: 100%;
+        margin-bottom: 12px;
+    }
+
+    form button {
+        width: 100%;
+        margin-top: 5px;
+    }
+
+    #studentForm,
+    #facultyForm,
+    #departmentForm,
+    #courseForm,
+    #academicYearForm,
+    #semesterForm,
+    #sectionForm,
+    #subjectForm {
+        padding: 14px;
+    }
+}
